@@ -1,0 +1,246 @@
+/* Product styling */
+
+.kings-regular {
+    font-family: "Kings", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.carattere-regular {
+    font-family: "Carattere", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.macondo-swash-caps-regular {
+    font-family: "Macondo Swash Caps", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.courgette-regular {
+    font-family: "Courgette", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: "Courgette", cursive;
+    background-color: rgb(246, 221, 250);
+    
+}
+
+strong {
+    color: #e49d52;
+    font-family: "Carattere", cursive;
+    font-size: 1.7rem;
+}
+
+em {
+    color: #7a8d28;
+    font-family: "Kings", cursive;
+    font-size: 1.7rem;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(56, 65, 129);
+    font-family: "Macondo Swash Caps", cursive;
+}
+
+h2 {
+    text-align: center;
+    color: rgb(124, 67, 162);
+    font-size: 1.8rem;
+}
+
+p {
+    text-align: left;
+    color: rgb(102, 60, 130);
+    font-size: 1.5rem;
+    padding-left: 27px;
+    padding-right: 27px;
+}
+
+span {
+    font-family: "Carattere", cursive;
+    color: rgb(65, 122, 140);
+    font-size: 1.7rem;
+}
+
+select {
+    font-family: "Courgette", cursive;
+    color: rgb(70, 126, 142);
+    font-size: 20px;
+
+}
+
+option {
+    color: rgb(70, 126, 142);
+    font-size: 20px;
+}
+
+input {
+    color: rgb(70, 126, 142);
+    font-size: 20px;
+    
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Kings", cursive;
+    padding: 20px 40px;
+    background-color: rgb(251, 197, 245);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 40px;
+    background-color: rgb(251, 197, 245);
+    color:#3e4e6f;
+
+}
+
+.footer-text {
+    font-family: "Macondo Swash Caps", cursive;
+    font-size: 2rem;
+
+}
+
+.img img{
+    width:23%;
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Ensure the image is treated as a block element */
+    margin: 0 auto; /* Center the image horizontally */
+    justify-content: center;
+}
+
+.header-text {
+    color:#3e4e6f;
+    font-size: 2rem;
+}
+
+.navi-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navi-links a {
+    color: #4d5f87;
+    text-decoration: none;
+    font-size: 27px;
+    transition: colour 0.3s ease;
+}
+
+.navi-links a:hover {
+    color: #9eacf3;
+
+}
+
+.container1 {
+    flex: 1;
+    display: flex;
+    box-sizing: border-box;
+    width: auto;
+    height: auto;
+    padding: 20px;
+
+} 
+
+.container2 {
+    flex: 1;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    padding: 20px;
+
+}
+
+.container2 h2 {
+    background: linear-gradient(to top, #cd5545,  rgb(113, 185, 135), rgb(170, 168, 69));
+    font-size: 2.5rem;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.container3 {
+    flex: 1;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: center;
+    flex-direction: row;
+    padding: 20px;
+    padding: 20px;
+
+} 
+
+.form {
+    width: 800px;
+    height: auto;
+
+}
+
+button {
+    background-color: #4d5f87;
+    color: white;
+    font-family: "Courgette", cursive;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* The outer box that clips the overlapping images */
+.slide-container {
+    display: flex;
+    gap: 15px;
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+} 
+
+/* The long row containing all the images */
+.slide-wrapper {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    
+}
+
+
+.slide-wrapper img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+}
+
+
+
+
+
+

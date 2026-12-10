@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Product Website</title>
+    <script src="https://kit.fontawesome.com/2a076cc277.js" crossorigin="anonymous"></script>
+    <link href="style.css" rel="stylesheet" type="text/css" >
+    <style>
+		@import url('https://fonts.googleapis.com/css2?family=Carattere&family=Courgette&family=Kings&family=Macondo+Swash+Caps&display=swap');
+		</style>
+  </head>
+  <body>
+    <!--This is the page Header-->
+		<header>
+			<!--Website logo-->
+			<div class="header-text">
+				<h1><a href="index.html"><img src="img/elogo.png" alt="Product logo" width="54"></a> Crochet Flower Bouquet Blanket</h1>
+			</div>
+      <div>
+			<!--This is the Navigation-->
+				<nav class="navi">
+					<ul class="navi-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="features.html">Features</a></li>
+						<li><a href="order.html">Order</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+    <div class="container3">
+      <!--This is the main details of the page ~ what this website is and who it's for-->
+      <main>
+        <form class="form" action="index.html" method="post">
+          <fieldset>
+            <p>
+              <label
+                >Flower Type
+                <select name="Flower Type">
+                  <option value="Regular">Rose $45</option>
+                  <option value="Regular">Tulip $45</option>
+                  <option value="M Rose">Rose Meduim $65</option>
+                  <option value="M Tulip">Tulip Medium $65</option>
+                  <option value="L Rose">Rose large $100</option>
+                  <option value="L Tulip">Tulip Large $100</option>
+                </select>
+              </label>
+            </p>
+            <p>
+              <!--Name attribute shouldn't have duplicate names-->
+              <label
+                >First and Last Name: <input type="text" name="name" >*
+              </label>
+            </p>
+            <p>
+              <label
+                >Email Address: <input type="email" name="email" >*
+              </label>
+            </p>
+            <p>
+              <label
+                >Phone Number: <input type="tel" name="phonenumber" >*
+              </label>
+            </p>
+            <p>
+              <label
+                >Street Number: <input type="number" name="homenumber" >*
+              </label>
+            </p>
+            <p>
+              <label>Street Name: <input type="text" name="streetname" >* 
+              </label>
+            </p>
+            <p>
+              <label>Postal Code: <input type="text" name="letter" >* 
+              </label>
+            </p>
+            <p>
+              <label
+                >Country: <input type="text" name="country" >*
+              </label>
+            </p>
+            <p>
+              <label>Province: <input type="text" name="province" >* 
+              </label>
+            </p>
+            <p>
+              <label>Notes/Messages:</label>
+            </p>
+            <p><textarea></textarea></p>
+            <p>
+              <button type="submit">Send in your order!</button>
+            </p>
+          </fieldset>
+        </form>
+      </main>
+    </div>
+
+    <!--This is the page Footer-->
+    <footer>
+      <div>
+        <p class="footer-text">&copy; Copyright Peace Johnson 2026. All Rights Reserved.</p>
+      </div>
+      <div>
+        <p class="footer-text">
+          Contact us here <i class="fa-solid fa-ellipsis" style="color: rgb(84, 71, 123);"></i>
+          <a href="https://www.instagram.com/ewaloopsss" target="_blank">
+            <i class="fa-brands fa-square-instagram" style="color: rgb(84, 71, 123);"></i>
+          </a>
+          <a href="https://ewaloopsss.square.site/" target="_blank">
+						<i class="fa-solid fa-ranking-star" style="color: rgb(84, 71, 123);"></i>
+          </a>
+        </p>
+			</div>
+		</footer>
+
+  </body>
+</html>
